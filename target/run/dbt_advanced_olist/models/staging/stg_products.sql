@@ -1,6 +1,6 @@
 
 
-  create or replace view `big-query-dbt-481111`.`dbt_dev_yourname_staging`.`stg_products`
+  create or replace view `rosie-data-project-testing`.`raw_olist_staging`.`stg_products`
   OPTIONS()
   as 
 
@@ -16,7 +16,7 @@
 */
 
 with source as (
-    select * from `big-query-dbt-481111`.`raw_olist`.`products`
+    select * from `rosie-data-project-testing`.`raw_olist_source`.`products`
 ),
 
 renamed as (

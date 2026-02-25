@@ -5,7 +5,7 @@
 
 
 select *
-from `big-query-dbt-481111`.`dbt_dev_yourname_staging`.`stg_order_items`
+from `rosie-data-project-testing`.`raw_olist_staging`.`stg_order_items`
 where order_item_key is null
 
 

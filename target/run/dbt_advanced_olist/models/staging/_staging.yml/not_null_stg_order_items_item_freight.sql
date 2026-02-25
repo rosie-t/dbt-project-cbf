@@ -6,7 +6,7 @@
     from (
       
         select *
-        from `big-query-dbt-481111`.`dbt_dev_yourname_dbt_test__audit`.`not_null_stg_order_items_item_freight`
+        from `rosie-data-project-testing`.`raw_olist_dbt_test__audit`.`not_null_stg_order_items_item_freight`
     
       
     ) dbt_internal_test
